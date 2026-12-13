@@ -1,0 +1,17 @@
+name: Workflow suggestion
+description: Suggest an improvement to a NetDeck AI workflow
+title: "[Suggestion]: "
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What were you trying to accomplish?
+      description: Explain the workflow and where you got stuck. Do not include production data. Report security issues privately at netdeckai@gmail.com.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What change would make it easier?
+    validations:
+      required: true
