@@ -1,0 +1,30 @@
+name: Product issue
+description: Report a redacted issue with NetDeck AI
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for non-security issues. Do not include hostnames, IP addresses, usernames, credentials, raw configs or customer data.
+        Report security issues privately to netdeckai@gmail.com with the subject "NetDeck AI security report."
+  - type: input
+    id: version
+    attributes:
+      label: NetDeck AI version and operating system
+      description: Include OS architecture and whether the test was in a VM.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What did you try, expect, and observe?
+      description: Use Offline Demo or an authorized, non-production lab where possible.
+    validations:
+      required: true
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed sensitive details and this is not a security report.
+          required: true
