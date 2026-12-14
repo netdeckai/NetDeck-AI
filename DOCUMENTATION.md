@@ -1,4 +1,13 @@
-# NetDeck AI documentation
-Start with Help → Offline Demo. Use Normal, Interface failure and Recovery to follow one sample probe. In an authorized lab, validate the SSH host key, capture a relevant output, and compare the finding against its source. Retained evidence is not a live assessment. Vendor and firmware coverage varies by command.
+# NetDeck AI Free: Quick start
 
-Use the documentation bundled with the exact approved build. For a missing or unclear step, email [netdeckai@gmail.com](mailto:netdeckai@gmail.com?subject=NetDeck%20AI%20documentation%20question) with the product version, operating system and the manual section. Do not send raw logs or credentials.
+**1.0.0 RC2.1 · Build 10007** · SKM
+
+Explore the [product tour](https://netdeckai.netlify.app/#features) before you install anything. Public downloads are pending.
+
+If you already have an authorized evaluation build:
+1. Open **Help → Offline Demo** and compare Normal, Interface failure and Recovery. No real credentials are needed for the demo.
+2. In Device Intelligence, choose a finding, inspect the command output behind it, and note which checks are missing. Saved evidence is historical; it does not prove current device state.
+3. Connect only to a lab or device you are authorized to use. Verify the SSH fingerprint against a trusted source before accepting it.
+4. Keep saved output and credentials private. Do not attach raw configurations, workplace logs or secrets to GitHub.
+
+See [known limitations](KNOWN_ISSUES.md), [community guidelines](COMMUNITY.md) and [private security reporting](SECURITY.md). Keep operating-system security protections enabled.
