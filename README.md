@@ -1,7 +1,7 @@
 # NetDeck AI Free
 **Intelligent Network Engineering Workspace** · Published by **SKM** · Free
 
-**1.0.0 RC2.1, Build 10007** is the current release candidate. This launch opens the website, documentation and community. **No public installers are available.**
+**[Download NetDeck AI Free 1.0.0 RC2.1 · Build 10008](https://github.com/netdeckai/NetDeck-AI/releases/tag/v1.0.0-rc2.1.10008)** for Windows x64 or macOS Apple Silicon. Free public beta for evaluation on non-production systems.
 
 ![NetDeck AI Device Intelligence beside the SSH terminal, with simulated lab data](branding/workspace.webp)
 
@@ -13,6 +13,6 @@ NetDeck AI brings multi-device SSH, split terminals, saved session output, Devic
 - [Report a bug or suggest an improvement](https://github.com/netdeckai/NetDeck-AI/issues/new/choose)
 - [Report a security issue privately](SECURITY.md)
 
-Windows x64 and macOS Apple Silicon are the target platforms. The Windows candidate is unsigned and may trigger Windows publisher or SmartScreen warnings. The macOS candidate is not notarized and may be blocked by Gatekeeper. Keep OS protections enabled. Downloads remain pending LGPL and Microsoft redistribution review and security screening.
+Windows Setup is unsigned. It was tested on Windows 11 ARM64 under x64 emulation; physical Intel/AMD validation is pending. The macOS Apple Silicon DMG is not notarized; Gatekeeper may warn or block it. Keep system protections enabled. See the [pre-release](https://github.com/netdeckai/NetDeck-AI/releases/tag/v1.0.0-rc2.1.10008) for prerequisites, checksums and licenses.
 
 © 2026 SKM. The application is proprietary. This repository contains public product information and feedback tools, not the application source code. Contact: [netdeckai@gmail.com](mailto:netdeckai@gmail.com).
