@@ -1,24 +1,18 @@
-<img src="branding/NetDeck_AI_Wordmark_Light_Surface.svg#gh-light-mode-only" width="230" alt="">
-<img src="branding/NetDeck_AI_Wordmark_Dark_Surface.svg#gh-dark-mode-only" width="230" alt="">
+# NetDeck AI Free
+**Intelligent Network Engineering Workspace** · Published by **SKM** · Free
 
-# NetDeck AI
-**Intelligent Network Engineering Workspace**
+**1.0.0 RC2.1, Build 10007** is the current release candidate. This launch opens the website, documentation and community. **No public installers are available.**
 
-NetDeck AI brings SSH, Device Intelligence and troubleshooting tools into a local-first workspace. Start with the Offline Demo, review what the available evidence supports, and use new captures to verify current state.
+![NetDeck AI Device Intelligence beside the SSH terminal, with simulated lab data](branding/workspace.webp)
 
-![Device Intelligence and terminal in an isolated lab](branding/workspace.webp)
+NetDeck AI brings multi-device SSH, split terminals, saved session output, Device Intelligence and diagnostics into a local-first workspace. Device Intelligence points back to captured output and flags gaps rather than guessing current state. The screenshot shows the actual app with simulated lab data.
 
-*Actual NetDeck AI application screenshot using simulated lab data.*
+- [Official website and product tour](https://netdeckai.netlify.app/)
+- [Quick start and documentation](DOCUMENTATION.md)
+- [Release notes](CHANGELOG.md) and [known limitations](KNOWN_ISSUES.md)
+- [Report a bug or suggest an improvement](https://github.com/netdeckai/NetDeck-AI/issues/new/choose)
+- [Report a security issue privately](SECURITY.md)
 
-Developed by SKM. © 2026 SKM. All rights reserved. The application is proprietary. This repository is intended for approved distribution materials, documentation and feedback, not application source.
+Windows x64 and macOS Apple Silicon are the target platforms. The Windows candidate is unsigned and may trigger Windows publisher or SmartScreen warnings. The macOS candidate is not notarized and may be blocked by Gatekeeper. Keep OS protections enabled. Downloads remain pending LGPL and Microsoft redistribution review and security screening.
 
-The beta is invitation-only. This starter contains no installer and makes no public-release claim. When an approved build is available, use its versioned release notes, verification details and matching documentation. Keep operating system security protections enabled.
-
-- [Documentation](DOCUMENTATION.md)
-- [Support](SUPPORT.md)
-- [Security reporting](SECURITY.md)
-- [Changelog](CHANGELOG.md) and [known issues](KNOWN_ISSUES.md)
-- [Community feedback](COMMUNITY.md)
-- Proprietary evaluation terms will accompany approved private builds.
-
-Official contact: [netdeckai@gmail.com](mailto:netdeckai@gmail.com).
+© 2026 SKM. The application is proprietary. This repository contains public product information and feedback tools, not the application source code. Contact: [netdeckai@gmail.com](mailto:netdeckai@gmail.com).
