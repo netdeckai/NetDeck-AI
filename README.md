@@ -9,6 +9,7 @@ NetDeck AI brings multi-device SSH, split terminals, saved session output, Devic
 
 - [Official website and product tour](https://netdeckai.netlify.app/)
 - [Quick start and documentation](DOCUMENTATION.md)
+- [Five-minute Device Intelligence lab](guides/offline-device-intelligence-lab.md)
 - [Release notes](CHANGELOG.md) and [known limitations](KNOWN_ISSUES.md)
 - [Report a bug or suggest an improvement](https://github.com/netdeckai/NetDeck-AI/issues/new/choose)
 - [Report a security issue privately](SECURITY.md)
