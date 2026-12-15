@@ -1,5 +1,6 @@
 # NetDeck AI | Community and beta feedback
-The evaluation is invitation-only. Use your approved private channel to discuss access, private builds or installer warnings.
+
+NetDeck AI Free Build 10008 is a public beta for evaluation on non-production systems. No invitation is required. See the [Build 10008 pre-release](https://github.com/netdeckai/NetDeck-AI/releases/tag/v1.0.0-rc2.1.10008) for downloads, prerequisites and installer warnings.
 
 - **Bug:** use the Product issue form if Issues is enabled, or email [netdeckai@gmail.com](mailto:netdeckai@gmail.com?subject=NetDeck%20AI%20beta%20feedback). Include the exact build, OS/architecture, steps, expected and observed result.
 - **Feature request:** use the Workflow suggestion form. Describe a real task, what you do now, and where the extra effort is. Use sample or authorized lab data.
