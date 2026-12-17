@@ -5,7 +5,7 @@
 
 ![NetDeck AI Device Intelligence beside the SSH terminal, with simulated lab data](branding/workspace.webp)
 
-NetDeck AI brings multi-device SSH, split terminals, saved session output, Device Intelligence and diagnostics into a local-first workspace. Device Intelligence points back to captured output and flags gaps rather than guessing current state. The screenshot shows the actual app with simulated lab data.
+NetDeck AI Free is a local-first SSH client and troubleshooting workspace for network engineers. Use split terminals for multiple devices and keep captured SSH command output with the device. For a change check or incident handoff, Device Intelligence points to the underlying output and flags what still needs verification. The screenshot shows the actual app with simulated lab data.
 
 - [Official website and product tour](https://netdeckai.netlify.app/)
 - [Quick start and documentation](DOCUMENTATION.md)
